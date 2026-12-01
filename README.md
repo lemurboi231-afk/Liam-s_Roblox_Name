@@ -1,4 +1,39 @@
-# Liam's Roblox Game
+# Jupiter 2011
+
+A round-based survival game inspired by the "Jupiter Incident 2011" meme. Your crew is
+stuck on a spaceship falling toward Jupiter, and the ship is full of living **keys** that
+hunt you down. Fix 3 generators to power the escape pod, then get to the pod before the
+keys catch you or the ship falls into Jupiter.
+
+The crew are made-up parody characters (like **Fast**, **Cheese**, **O. Algo** and
+**Captain Kick**), each with their own colors, hats and nametag. Fast runs faster, and
+Cheese is very, very large.
+
+## How to play
+
+1. Everyone waits in the **lobby** (the floating platform) until the countdown ends.
+2. You get sent to the ship and given a random crew role.
+3. After a few seconds, the **keys wake up**. When your screen pulses red, one is close!
+4. Find the 3 red **generators** and hold **E** to repair them.
+5. When all 3 are fixed, the red door to the **Escape Pod** opens. Run into the pod to escape.
+6. Orange boxes are **black box recordings**. Press **E** to hear what happened on the ship.
+
+## Where the game code is
+
+| File | What it does |
+| --- | --- |
+| `src/shared/Config.luau` | All the numbers: round length, how fast keys are, how many keys, and more |
+| `src/shared/Crew.luau` | The crew characters: names, colors, hats, speed and size. Add your own here! |
+| `src/shared/Logs.luau` | The black box recordings. Write your own lore here |
+| `src/server/MapBuilder.luau` | Builds the lobby, the ship and Jupiter out of code |
+| `src/server/KeyMonster.luau` | The key monsters and how they chase players |
+| `src/server/RoundManager.luau` | The lobby, rounds, generators, escape pod and results |
+| `src/server/CrewOutfits.luau` | Dresses players up as their crew character |
+| `src/client/main.client.luau` | The stuff on your screen: timer, messages, logs, red danger glow |
+
+The whole map is built by code when the game starts, so you don't need to build anything
+in Studio. If your place has the default Baseplate and SpawnLocation, the game moves them
+out of the way while playing (your saved place isn't changed).
 
 The game's code lives in this repository. **Rojo** copies it into Roblox Studio for you,
 so whenever new code is added here you just pull it down and it appears in Studio.
@@ -53,13 +88,17 @@ The easiest way to get Rojo is through VS Code, a free code editor.
    This is the same as running `rojo serve` in a terminal.
 3. **Connect Studio.** Open your place in Roblox Studio, go to the **Plugins** tab,
    click **Rojo**, and click **Connect**.
-4. **Check it works.** Press **Play** in Studio and look in the **Output** window
-   (View > Output). You should see:
+4. **Check it works.** Press **Play** in Studio. You should appear on the lobby platform
+   with a countdown at the top of the screen. The **Output** window (View > Output)
+   should say:
 
    ```
-   Server started! Rojo is working.
-   Hello, YourName!
+   [Jupiter] Building the ship...
+   [Jupiter] Ship ready. Starting the mission loop.
    ```
+
+   To test with more than one player, go to the **Test** tab, set the players number
+   to 2 or 3, and click **Start**.
 
 While Rojo is connected, any change to the files in `src/` shows up in Studio right away.
 
