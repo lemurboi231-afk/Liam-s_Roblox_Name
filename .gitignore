@@ -1,0 +1,14 @@
+# Roblox place files (keep your game files out of git; the code lives in src/)
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Rojo build output
+build/
+
+# Editor and OS clutter
+.vscode/
+.DS_Store
+Thumbs.db
+sourcemap.json
