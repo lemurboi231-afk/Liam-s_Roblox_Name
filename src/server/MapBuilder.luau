@@ -305,7 +305,7 @@ local function buildLobby(map: Instance)
 
 	makeSign(
 		lobby,
-		"JUPITER MISSION 2011",
+		"JUPITER 2011",
 		CFrame.new(LOBBY_POS + Vector3.new(0, 12, -34)) * CFrame.Angles(0, math.pi, 0),
 		Vector3.new(40, 8, 0.5)
 	)

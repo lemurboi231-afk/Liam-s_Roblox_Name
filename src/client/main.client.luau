@@ -86,7 +86,7 @@ local function refreshBar()
 			gameState:GetAttribute("GeneratorsNeeded") or 3
 		)
 	elseif phase == "Lobby" then
-		infoLabel.Text = "JUPITER MISSION 2011"
+		infoLabel.Text = "JUPITER 2011"
 	else
 		infoLabel.Text = ""
 	end

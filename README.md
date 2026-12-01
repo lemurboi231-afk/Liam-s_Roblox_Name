@@ -1,4 +1,4 @@
-# Liam's Roblox Game: Jupiter Mission 2011
+# Jupiter 2011
 
 A round-based survival game inspired by the "Jupiter Incident 2011" meme. Your crew is
 stuck on a spaceship falling toward Jupiter, and the ship is full of living **keys** that
